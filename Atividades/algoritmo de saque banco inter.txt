@@ -1,0 +1,14 @@
+ALGORITMO DE SAQUE BANCO INTER
+1 - Inserir o cartão do Banco Inter no local indicado
+2 - Aguardar a leitura do chip e o surgimento das opções na tela
+3 - Selecionar a opção "SAQUE"
+4 - Na tela seguinte, escolher "CONTA CORRENTE"
+5 - Escolher o valor do saque
+6 - Pressionar o botão "CONFIRMA" ou "ENTRA"
+7 - Digitar a senha de 4 dígitos
+8 - Pressionar "CONFIRMA" ou "ENTRA" novamente
+9 - Aguardar o processamento da solicitação
+10 - Retirar o cartão
+11 - Retirar o dinheiro da gaveta que se abrirá
+13 - Decidir sobre a impressão do comprovante/recibo
+14 - Guardar o dinheiro, o cartão e o recibo

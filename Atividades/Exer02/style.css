@@ -1,0 +1,55 @@
+body {
+    align-items: center;
+}
+
+p {
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    font-size: 12px;
+}
+
+#camada1 {
+    position: absolute;
+    left: 50px;
+    width: 200px;
+    height: 150px;
+    background-color: blue;
+}
+
+#camada2 {
+    position: absolute;
+    left: 200px;
+    width: 1000px;
+    height: 150px;
+    background-color: red;
+}
+
+#camada3 {
+    position: absolute;
+    top: 150px;
+    left: 50px;
+    width: 1150px;
+    height: 75px;
+    background-color: greenyellow;
+}
+
+#camada4 {
+    position: absolute;
+    top: 175px;
+    left: 50px;
+    width: 1110px;
+    height: 550px;
+    background-color: yellow;
+    border: 10px solid red;
+    padding: 10px;
+}
+
+#camada5 {
+    position: absolute;
+    top: 765px;
+    left: 50px;
+    width: 1150px;
+    height: 100px;
+    background-color: gray;
+}
